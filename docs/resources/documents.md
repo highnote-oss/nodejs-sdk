@@ -30,7 +30,9 @@ End a document upload session.
 
 **Parameters**
 
-- `input.documentUploadSessionId` (string, **required**) — The ID of the document upload session
+- `input.documentUploadSessionId` (string, **required**) — The ID of the document upload session.
+
+  Errors about the session, such as the session not being in a state that allows it to be ended or required documents not having been uploaded, are returned as a `UserError` whose `errorPath` points to this field.
 
 **Returns** `DocumentUploadSession`.
 
@@ -50,7 +52,9 @@ Start a document upload session.
 
 **Parameters**
 
-- `input.documentUploadSessionId` (string, **required**) — The ID of the document upload session
+- `input.documentUploadSessionId` (string, **required**) — The ID of the document upload session.
+
+  Errors about the session, such as the session not being in a state that allows it to be started, are returned as a `UserError` whose `errorPath` points to this field.
 
 **Returns** `DocumentUploadSession`.
 
